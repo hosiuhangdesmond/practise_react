@@ -1,12 +1,15 @@
+import Hello from '../components/Hello';
+import CurrentDate from '../components/CurrentDate';
 import "./App.css";
 
-function App() {
+const App = () => {
   return (
-    <main style={{ padding: "2rem", fontFamily: "sans-serif" }}>
-      <h1>My Custom React App</h1>
-      <p>Ready to build something amazing!</p>
-    </main>
+    <>
+      <h1>My React App</h1>
+      <Hello />
+      <CurrentDate />
+    </>
   );
-}
+};
 
 export default App;
